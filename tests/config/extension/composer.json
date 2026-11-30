@@ -4,7 +4,7 @@
 		"codeception/module-rest": "^3.4.4",
 		"codeception/module-phpbrowser": "^3.0.2",
 		"codeception/module-db": "^3.2.2",
-		"digital-peak/dpception": "^0.15.0"
+		"digital-peak/dpception": "^0.16.0"
 	},
 	"autoload-dev": {
 		"psr-4": {

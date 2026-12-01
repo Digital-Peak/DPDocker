@@ -8,6 +8,7 @@
 declare(strict_types=1);
 
 use Rector\CodeQuality\Rector\LogicalAnd\LogicalToBooleanRector;
+use Rector\CodingStyle\Rector\Stmt\NewlineAfterStatementRector;
 use Rector\CodingStyle\Rector\Use_\SeparateMultiUseImportsRector;
 use Rector\Config\RectorConfig;
 use Rector\DeadCode\Rector\ClassMethod\RemoveUnusedPrivateMethodRector;
@@ -39,6 +40,8 @@ $config = RectorConfig::configure()
 		// Keep docs
 		RemoveUselessParamTagRector::class,
 		RemoveUselessReturnTagRector::class,
+		// Keep <?php } ? on same line
+		NewlineAfterStatementRector::class,
 		// Do not remove methods and properties
 		RemoveUnusedPrivateMethodRector::class,
 		// Stay safe and do not remove code

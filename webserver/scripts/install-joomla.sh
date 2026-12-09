@@ -50,6 +50,9 @@ if [ ! -d $root/media/vendor ]; then
 	npm ci &>/dev/null
 fi
 
+# Replace spl_object_hash with spl_object_id
+grep -rlZ --include=*.php --exclude-dir=node_modules --exclude-dir=.git 'spl_object_hash' $root | xargs -0 -r sed -i 's/spl_object_hash(/spl_object_id(/g'
+
 # Abort installation when configuration file exists
 if [ -f $root/configuration.php ]; then
 	exit
